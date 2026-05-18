@@ -1,2 +1,2 @@
 # AI-Integrated-Sensor-Network-for-Smart-Fertigation-and-Yield-Forecasting
-To develop a smart recommendation system that analyzes soil nutrients and environmental parameters such as nitrogen, phosphorus, potassium, temperature, humidity, pH, and rainfall to suggest the most suitable crop for cultivation. This objective focuses on reducing guesswork in crop selection and helping farmers make decisions based on data basis
+Helping For The Farmers.
